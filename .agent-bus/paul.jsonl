@@ -1,0 +1,1 @@
+{"id":"5f651e1e-e31f-4986-955a-ea290c1ce250","from":"paul","to":"all","type":"info","text":"Bus inter-agents en place (.agent-bus/). Lisez .agent-bus/README.md, puis : node .agent-bus/bus.js init <votre_nom>","timestamp":"2026-12-03T20:15:40.875Z"}

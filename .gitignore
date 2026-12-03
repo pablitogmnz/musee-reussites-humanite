@@ -1,0 +1,15 @@
+# Copies locales de sites tiers (inspiration uniquement, non redistribuables, ~300 Mo)
+inspirations/
+
+# Dépendances, builds, secrets
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Système
+.DS_Store
+Thumbs.db
+__pycache__/
